@@ -91,6 +91,7 @@ Third-year Computer Engineering student at Universidad Rey Juan Carlos. I build 
 
 ## Hackathons
 
+- **Hack Finance 2026** (UC3M) · **3rd place** with [Idóneo](https://idoneo-app.vercel.app), a voice or text interview that builds a MiFID investor profile, with evidence for every answer.
 - **II Datathon LoDCOREMadrid 2026** (UC3M) · **Finalist** with [CABIDA](https://cabida.vercel.app), an open-data tool for Madrid's population growth.
 - **HackSpain 2026** · Maisa track with [FactU](https://github.com/manchadito09/HackSpain-Maisa-Bacon-Queso), automated invoice review with OCR and LLMs.
 
