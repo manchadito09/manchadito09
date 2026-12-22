@@ -45,7 +45,6 @@ Third-year Computer Engineering student at Universidad Rey Juan Carlos. I build 
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
       <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square" />
       <img src="https://img.shields.io/badge/ElevenLabs-333?style=flat-square" />
       <img src="https://img.shields.io/badge/MCP-6E56CF?style=flat-square" />
     </td>
